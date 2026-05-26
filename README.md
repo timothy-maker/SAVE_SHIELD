@@ -98,3 +98,9 @@ Install:
 
 ```bash
 soroban contract build
+
+#DeployedContract
+CA6PA3ILFREV2WOEXWPCD6OVQIXMTV6A2XJSIYK3FYYBFR6KDIURSK46
+
+#Proof
+![alt text](Screenshot.png)
